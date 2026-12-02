@@ -3,7 +3,8 @@
 	"extends": ["config:recommended", "helpers:pinGitHubActionDigests"],
 	"minimumReleaseAge": "7 days",
 	"lockFileMaintenance": {
-		"enabled": true
+		"enabled": true,
+		"automerge": true
 	},
 	"vulnerabilityAlerts": {
 		"enabled": true,
@@ -14,6 +15,10 @@
 			"description": "TypeScript 7 breaks n8n-node lint (typescript-eslint); hold until @n8n/node-cli supports it",
 			"matchPackageNames": ["typescript"],
 			"allowedVersions": "<7"
+		},
+		{
+			"matchUpdateTypes": ["minor", "digest"],
+			"automerge": true
 		}
 	]
 }
