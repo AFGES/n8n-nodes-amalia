@@ -17,7 +17,7 @@
 			"allowedVersions": "<7"
 		},
 		{
-			"matchUpdateTypes": ["minor", "digest"],
+			"matchUpdateTypes": ["minor", "patch", "digest"],
 			"automerge": true
 		}
 	]
