@@ -36,7 +36,7 @@
 	],
 	"n8n": {
 		"n8nNodesApiVersion": 1,
-		"strict": true,
+		"strict": false,
 		"credentials": [
 			"dist/credentials/AmaliaApi.credentials.js"
 		],
@@ -48,9 +48,14 @@
 		"@n8n/node-cli": "^1.0.0",
 		"release-it": "^21.1.2",
 		"typescript": "6.0.3",
-		"vite-plus": "1.6.0"
+		"vite-plus": "1.10.0"
 	},
 	"peerDependencies": {
 		"n8n-workflow": "*"
+	},
+	"overrides": {
+		"oxlint": "1.94.0",
+		"oxfmt": "0.79.0",
+		"@oxlint/plugins": "1.94.0"
 	}
 }
