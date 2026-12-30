@@ -2,6 +2,7 @@
 	"$schema": "https://docs.renovatebot.com/renovate-schema.json",
 	"extends": ["config:recommended", "helpers:pinGitHubActionDigests"],
 	"minimumReleaseAge": "7 days",
+	"platformAutomerge": false,
 	"lockFileMaintenance": {
 		"enabled": true,
 		"automerge": true
