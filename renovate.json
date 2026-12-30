@@ -19,6 +19,11 @@
 		{
 			"matchUpdateTypes": ["minor", "patch", "digest"],
 			"automerge": true
+		},
+		{
+			"description": "No release timestamp here: the 7-day check would stay pending and block automerge",
+			"matchUpdateTypes": ["lockFileMaintenance"],
+			"minimumReleaseAge": null
 		}
 	]
 }
